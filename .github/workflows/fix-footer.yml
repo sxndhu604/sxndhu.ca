@@ -1,0 +1,33 @@
+name: Fix footer wrapping
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fix footer wrapping and remove one-time workflows
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          pages = ['music.html','merch.html','videos.html','press.html','book.html','respect-code.html','immortal.html','ep.html','tour.html','gallery.html','fans.html','lyrics.html','contact.html']
+          old = 'footer a{margin-right:12px;white-space:nowrap}'
+          new = 'footer a{display:inline-block;margin:0 12px 6px 0}'
+          for name in pages:
+              p = pathlib.Path(name)
+              if p.exists():
+                  text = p.read_text(encoding='utf-8')
+                  if old in text:
+                      p.write_text(text.replace(old, new), encoding='utf-8')
+          for wf in ['.github/workflows/add-all-links-portal.yml', '.github/workflows/fix-footer.yml']:
+              pathlib.Path(wf).unlink(missing_ok=True)
+          PY
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A music.html merch.html videos.html press.html book.html respect-code.html immortal.html ep.html tour.html gallery.html fans.html lyrics.html contact.html .github/workflows
+          git diff --cached --quiet || git commit -m "Fix footer link wrapping and remove one-time workflows"
+          git push
