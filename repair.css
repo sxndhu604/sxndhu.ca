@@ -1,3 +1,4 @@
+body .hero{background:transparent!important}body .hero img.bg,body .hero-bg{z-index:1!important}body .hero:after{z-index:2!important;background:linear-gradient(180deg,rgba(5,13,12,.28),rgba(5,13,12,0)42%,rgba(5,13,12,.92)88%)!important}body .hero-in,body .hero nav{background:transparent!important;position:relative!important;z-index:3!important}
 body .hero img.bg,body .hero-bg{left:0!important;right:auto!important;top:0!important;z-index:0!important}
 body .card .cover-merch{background-image:url('assets/opt/img-a9e6188099-960.webp')!important}
 body .hero-bg,body .hero img.bg{display:block!important;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;transform:none!important;clip-path:none!important;-webkit-mask-image:none!important;mask-image:none!important;filter:none!important;animation:none!important;opacity:1!important;visibility:visible!important}
