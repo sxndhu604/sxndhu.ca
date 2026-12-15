@@ -1,0 +1,29 @@
+/* SXNDHU media/layout repair, 2026-12-15.
+   Loaded by premium.css (@import) and directly by index.html / links.html.
+   Fixes invisible hero photos, white/black wide bars on images and video
+   embeds, card covers that stopped short of the card edge, the gold wide
+   blob over section headings, and wide-desktop / tidy-mobile layout. */
+:root{color-scheme:dark!important}
+html{background:#050d0c!important;color-scheme:dark!important;overflow-x:hidden}
+body{background:#050d0c!important;overflow-x:hidden}
+body img{background:#0a1714;color:transparent;max-width:100%}
+body video{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#000}
+body iframe{display:block;width:100%!important;max-width:100%;border:0;background:#000;color-scheme:light}
+body iframe[src*="youtube"]{aspect-ratio:16/9;height:auto!important;min-height:0!important}
+body iframe[src*="spotify"]{height:560px!important;max-height:82svh;background:#121212}
+body .hero{isolation:isolate;overflow:hidden;min-height:min(88svh,920px)}
+body .hero-bg{z-index:0!important;opacity:1!important;background-image:url('assets/opt/img-0ff45a92e1-1100.webp')!important;background-size:cover!important;background-position:center 22%!important;background-repeat:no-repeat!important}
+body .hero>img.bg,body .hero img.bg,body img.hero-img{position:absolute;inset:0;width:100%!important;height:100%!important;max-width:none;object-fit:cover!important;object-position:center 22%;opacity:1!important;visibility:visible!important;z-index:0}
+body .hero:after{z-index:1!important;pointer-events:none;background:linear-gradient(180deg,rgba(5,13,12,.58),rgba(5,13,12,.10)38%,rgba(5,13,12,.88)82%,#050d0c)!important}
+body .hero nav,body .hero-in,body .hero-content{position:relative;z-index:2}
+body .wrap:before,body main:before{content:none!important;display:none!important}
+body .wrap,body .container{width:min(1440px,100%);max-width:1440px!important;margin-inline:auto;padding-inline:clamp(18px,4vw,56px)}
+body .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+body .card{opacity:1!important;transform:none!important;overflow:hidden}
+body .card .cover,body .card .cover-merch{display:block;width:calc(100% + 40px)!important;max-width:none!important;height:auto!important;aspect-ratio:16/9;object-fit:cover!important;object-position:center;background-color:#0a1714}
+body .card .cover-merch{background-image:url('assets/opt/img-a9e61c2f83-900.webp')!important;background-size:cover!important;background-position:center!important}
+body .poster-img,body .featured-card img,body .video-card img,body .release-card img,body .merch-card img,body .gallery-card img,body .frame-card img{display:block;width:100%!important;max-width:none!important;height:auto;aspect-ratio:16/9;object-fit:cover!important;object-position:center}
+body .poster-img{aspect-ratio:4/5}
+body .brand img,body .logo img,body img.logo,body .socials img,body .icon img{object-fit:contain!important;background:transparent;aspect-ratio:auto}
+@media(min-width:1024px){body .grid{grid-template-columns:repeat(3,minmax(0,1fr))}body .hero-bg{background-position:center 18%!important}}
+@media(max-width:640px){body .hero{min-height:76svh}body .grid{grid-template-columns:minmax(0,1fr)}body iframe[src*="spotify"]{height:480px!important}body .pill{padding:10px 14px}body h1{font-size:clamp(42px,14vw,64px);line-height:1.02}}
