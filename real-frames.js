@@ -155,7 +155,7 @@
       nav.forEach(function (a) { if (/photos/i.test(a.textContent)) a.textContent = 'Real Frames'; });
       return true;
     }
-    var gallery = document.querySelector('.sx-gallery');
+    var gallery = document.querySelector('#sx-frames .sx-grid, .sx-gallery');
     if (gallery) {
       var card = gallery.closest('section') || gallery.parentElement;
       if (card) {
