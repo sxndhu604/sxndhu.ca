@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://sxndhu.ca/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -16,44 +16,44 @@
     </image:image>
   </url>
   <url>
-    <loc>https://sxndhu.ca/#listen</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://sxndhu.ca/links.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://sxndhu.ca/#music</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://sxndhu.ca/respect-code.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://sxndhu.ca/#videos</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://sxndhu.ca/gallery.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sxndhu.ca/#playlists</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://sxndhu.ca/ep.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sxndhu.ca/#photos</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://sxndhu.ca/lyrics.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sxndhu.ca/#about</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://sxndhu.ca/contact.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://sxndhu.ca/#booking</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://sxndhu.ca/book.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
