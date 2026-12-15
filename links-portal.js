@@ -2,25 +2,10 @@
 (function(){var s=document.createElement('style');s.textContent='.sx-logo{display:none!important}.corner-logo{width:46px!important;height:auto!important;background:transparent!important}.mshow{padding:10px 14px!important}.mshow .mgrid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:10px!important}.mshow .mprod:nth-child(n+3){display:none!important}.mshow .mprod{padding:8px!important}.mshow .mprod img{height:96px!important;width:100%!important;object-fit:cover!important}.mshow .mstores a{padding:9px 4px!important;font-size:12px!important}';(document.head||document.documentElement).appendChild(s);})();
 // SXNDHU links portal — manageable updates in one place.
 // RULE: Ask permission before updating the Latest Update / latest official song below.
-// Real Frames: stills/photos only, no videos and no folder link. To manage it,
-// add or remove one photo ID line in PHOTOS below — the gallery updates itself.
+// Real Frames: stills/photos only, no videos and no Drive folder link.
+// Manage photos in real-frames.js — same gallery on portal and website.
 const LATEST = { title: 'Respect Code', label: 'Official Video', youtube: '8-kZOkszb1I' };
-const PHOTOS = [
-  '1afGvIM2MrHGf0qYI8-86GLPE9bldnKX9',
-  '11U_6-uENlW60LdFOl74QlBE2oW2heGtk',
-  '1rdHOQKqTI_D6APGTQTNIa7tHVIUHafOp',
-  '1rgD2y81GiW0j1MNHn4l1o8kPdBaeWkpd',
-  '1T6-B5foxBGiUMgo-iqgfeWUeTJ8NilCn',
-  '1OuD9j5fFb_ZXHgcYaG0lm1Ozb3IosgKW',
-  '1BFoT0S91oaBRRwgHGXy01ceOk2PCTuHG',
-  '1UhdU4gCv1gWfuFVZOFXdbwmBz3PubKB3',
-  '1XwWJc2W6Vs5UC0OdUBqTlqf16EP54f5t',
-  '1gX6hFYZrN2IGd1k0vgEzZFDlXkh9_N-g',
-  '1MT4jxa3e9xZnuvNXFqQXfd4i-7HTF_Qp',
-  '1gjqvjn0n72AH4Gts3bZqNNMMBSrGpT3-',
-  '1-Qf1nx2oSjKrfURhn4NqmeDzc3skGv1i',
-  '1wH8GY-Chsav3sF2goRQNdlCxR32r8xsC'
-];
+const PHOTOS = []; // Real Frames photos are managed in real-frames.js (one place, both sides).
 (function () {
   var css = `
   .sx-logo{position:absolute;top:10px;right:12px;width:46px;height:46px;object-fit:contain;background:transparent;border-radius:50%;mix-blend-mode:screen;z-index:50}
