@@ -1,3 +1,4 @@
+.hero{min-height:0!important}
 body .hero img.bg,body .hero-bg{mix-blend-mode:normal!important;background-color:transparent!important;object-fit:cover!important;object-position:center!important;min-height:100%!important}
 body .hero{background:transparent!important}body .hero img.bg,body .hero-bg{z-index:1!important}body .hero:after{z-index:2!important;background:linear-gradient(180deg,rgba(5,13,12,.28),rgba(5,13,12,0)42%,rgba(5,13,12,.92)88%)!important}body .hero-in,body .hero nav{background:transparent!important;position:relative!important;z-index:3!important}
 body .hero img.bg,body .hero-bg{left:0!important;right:auto!important;top:0!important;z-index:0!important}
