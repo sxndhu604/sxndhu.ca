@@ -1,3 +1,5 @@
+// Compact merch (2 items) + small transparent final logo, top right.
+(function(){var s=document.createElement('style');s.textContent='.sx-logo{display:none!important}.corner-logo{width:46px!important;height:auto!important;background:transparent!important}.mshow{padding:10px 14px!important}.mshow .mgrid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:10px!important}.mshow .mprod:nth-child(n+3){display:none!important}.mshow .mprod{padding:8px!important}.mshow .mprod img{height:96px!important;width:100%!important;object-fit:cover!important}.mshow .mstores a{padding:9px 4px!important;font-size:12px!important}';(document.head||document.documentElement).appendChild(s);})();
 // SXNDHU links portal — manageable updates in one place.
 // RULE: Ask permission before updating the Latest Update / latest official song below.
 // Real Frames: stills/photos only, no videos and no folder link. To manage it,
