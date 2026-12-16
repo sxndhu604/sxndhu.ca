@@ -212,7 +212,7 @@ FOLDERS.forEach(function(f,fi){
  head.innerHTML='<span class="ficon" style="background:'+f.color+'">'+ICONS[f.icon]+'</span><span><h2>'+f.title+'</h2><p>'+f.desc+'</p></span><span class="count">'+f.links.filter(function(l){return l.url}).length+'</span><span class="chev">›</span>';
  head.onclick=function(){sec.classList.toggle('open')};
  var box=document.createElement('div');box.className='links';
- f.links.forEach(function(l){
+ f.links.filter(function(l){return l.url}).forEach(function(l){
   var row=document.createElement('div');row.className='link'+(l.url?'':' missing');
   row.dataset.search=(l.name+' '+l.sub+' '+f.title).toLowerCase();
   row.innerHTML='<span class="tile" style="background:'+l.color+'">'+ICONS[l.icon]+'</span><span class="ltxt"><b>'+l.name+'</b><span>'+l.sub+'</span></span>';
