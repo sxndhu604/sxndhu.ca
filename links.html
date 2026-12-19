@@ -83,7 +83,14 @@ h1{text-transform:uppercase;text-shadow:0 6px 34px rgba(0,0,0,.7)}
 .link:hover,.quick a:hover{transform:translateY(-4px);box-shadow:0 18px 42px rgba(0,0,0,.35)}
 .folder{border-radius:26px;overflow:hidden}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-</style><link rel="icon" type="image/png" href="sxndhu-logo.png"><link rel="apple-touch-icon" href="sxndhu-logo.png"></head><body><main class="wrap">
+</style><link rel="icon" type="image/png" href="sxndhu-logo.png"><link rel="apple-touch-icon" href="sxndhu-logo.png"><link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0d0d0c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="SXNDHU">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+</head><body><main class="wrap">
 <section class="hero"><img fetchpriority="high" class="bg" src="assets/opt/img-0ff45a92e1-1100.webp" alt="SXNDHU">
 <div class="hero-in"><img class="avatar" src="assets/opt/img-0ff45a92e1-1100.webp" alt="SXNDHU profile picture">
 <div><h1>SXNDHU</h1><p class="sub">Punjabi Hip-Hop · Surrey, BC · Respect Code out now</p></div>
@@ -249,4 +256,25 @@ document.getElementById('q').addEventListener('input',function(){
  });
  document.getElementById('empty').style.display=any?'none':'block';
 });
-</script><img class="corner-logo" src="sxndhu-logo.png" alt="SXNDHU logo" style="position:fixed;top:10px;right:10px;width:64px;z-index:9999;pointer-events:none"><script src="links-portal.js?v=20261215"></script><script src="real-frames.js?v=20261215"></script></body></html>
+</script><img class="corner-logo" src="sxndhu-logo-transparent.png" alt="SXNDHU logo" style="position:fixed;top:10px;right:10px;width:64px;z-index:9999;pointer-events:none;background:transparent;border:none;object-fit:contain"><script src="links-portal.js?v=20261215"></script><script src="real-frames.js?v=20261215"></script><style id="sx-listen-bar-css">
+#sx-listen-bar{display:none}
+@media(max-width:820px){
+ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))!important}
+ #sx-listen-bar{display:flex;position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:9998;gap:8px;padding:8px;border-radius:999px;background:rgba(13,13,12,.92);backdrop-filter:blur(14px);box-shadow:0 10px 32px rgba(0,0,0,.35)}
+ #sx-listen-bar a{flex:1;text-align:center;padding:12px 4px;border-radius:999px;font:800 14px Archivo,system-ui,sans-serif;text-decoration:none;color:#f2f0ea;background:rgba(255,255,255,.10)}
+ #sx-listen-bar a:first-child{background:#d4a017;color:#111}
+ #sx-install{display:none;position:fixed;right:14px;bottom:calc(86px + env(safe-area-inset-bottom));z-index:9998;border:0;border-radius:999px;padding:10px 16px;background:#d4a017;color:#111;font:800 13px Archivo,system-ui,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+}
+</style>
+<nav id="sx-listen-bar" aria-label="Listen">
+<a href="https://open.spotify.com/artist/7Mi8RpF66gGb90bb3B1kbb" target="_blank" rel="noopener">▶ Listen</a>
+<a href="https://www.youtube.com/@Sxndhuuuuu" target="_blank" rel="noopener">YouTube</a>
+<a href="/links.html">All Links</a>
+</nav>
+<button id="sx-install" type="button">Install app</button>
+<script>
+if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}))}
+let sxPrompt;addEventListener('beforeinstallprompt',e=>{e.preventDefault();sxPrompt=e;const b=document.getElementById('sx-install');if(b)b.style.display='block'});
+document.addEventListener('click',async e=>{if(e.target&&e.target.id==='sx-install'&&sxPrompt){sxPrompt.prompt();await sxPrompt.userChoice;sxPrompt=null;e.target.style.display='none'}});
+</script>
+</body></html>
